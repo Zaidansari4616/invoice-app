@@ -1,0 +1,124 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+  margin: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus {
+  border-color: black;
+}
+
+#productsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.product-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 10px;
+  align-items: center;
+  background: #fafafa;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+#addProductBtn {
+  background: #1e88e5;
+  color: white;
+  width: fit-content;
+}
+
+#addProductBtn:hover {
+  background: #1565c0;
+}
+
+button[type="submit"] {
+  background: black;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #333;
+}
+
+.remove-btn {
+  background: #e53935;
+  color: white;
+  padding: 10px 14px;
+}
+
+.remove-btn:hover {
+  background: #c62828;
+}
+
+.invoice-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  background: #fafafa;
+}
+
+.invoice-card h3 {
+  margin-top: 0;
+}
+
+.invoice-card button {
+  margin-right: 10px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.invoice-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  background-color: black;
+  color: white;
+}
+
+.invoice-card button:active {
+  transform: scale(0.96);
+}

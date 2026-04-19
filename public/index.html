@@ -1,0 +1,45 @@
+<html>
+  <head>
+    <title>Invoice Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Invoice Generator</h1>
+
+      <form id="invoiceForm">
+        <input
+          type="text"
+          id="invoiceNo"
+          placeholder="Invoice Number (Example: INV-101)"
+        />
+        <input
+          type="text"
+          id="customerName"
+          placeholder="Customer Name"
+          required
+        />
+        <input
+          type="text"
+          id="customerAddress"
+          placeholder="Customer Address"
+          required
+        />
+        <input type="text" id="customerGST" placeholder="Customer GST" />
+
+        <h3>Products</h3>
+
+        <div id="productsContainer"></div>
+
+        <button type="button" id="addProductBtn">Add More Product</button>
+
+        <button type="submit">Create Invoice</button>
+      </form>
+
+      <h2>All Invoices</h2>
+      <div id="invoiceList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
